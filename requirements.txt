@@ -1,0 +1,17 @@
+# Environment variables (setup_simple, setup_detailed, mapper_simple, mapper_detailed)
+python-dotenv>=1.0.0
+
+# PostgreSQL database adapter
+psycopg2-binary>=2.9.9
+
+# Data generation (setup_simple, setup_detailed)
+Faker>=22.0.0
+
+# HTTP requests (setup_simple, setup_detailed - postcodes.io API)
+requests>=2.31.0
+
+# Data manipulation (mapper_simple, mapper_detailed)
+pandas>=2.1.0
+
+# Interactive maps (mapper_simple, mapper_detailed)
+folium>=0.15.0
